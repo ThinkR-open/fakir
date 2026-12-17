@@ -1,9 +1,12 @@
 # Changelog
 
-## fakir 1.0.0
+## fakir 1.1.0
 
-CRAN release: 2023-04-13
-
+- Replace defunct
+  [`purrr::rerun()`](https://purrr.tidyverse.org/reference/rerun.html)
+  with [`purrr::map()`](https://purrr.tidyverse.org/reference/map.html),
+  fixing CRAN check errors with recent versions of purrr.
+- Fix “Lost braces” Rd NOTE in `fra_sf` documentation.
 - fix: fixing issue with locals in fake_ticket_client
   ([\#9](https://github.com/Thinkr-open/fakir/issues/9))
 
