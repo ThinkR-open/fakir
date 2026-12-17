@@ -19,6 +19,6 @@ A data frame with 96 rows, 5 variables and a spatial geometry (MULTIPOLYGON):
 fra_sf
 }
 \description{
-A map of France as {sf} object. Can be used as dataset or for maps
+A map of France as \pkg{sf} object. Can be used as dataset or for maps
 }
 \keyword{datasets}

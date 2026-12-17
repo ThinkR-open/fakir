@@ -6,4 +6,5 @@
 
 This release fixes the problems shown on the CRAN check results page
 (deadline 2027-01-09): `purrr::rerun()`, which is defunct in recent
-versions of purrr, has been replaced with `purrr::map()`.
+versions of purrr, has been replaced with `purrr::map()`. The "Lost braces" Rd NOTE in
+`fra_sf.Rd` has also been fixed.
