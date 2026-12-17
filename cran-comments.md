@@ -1,16 +1,9 @@
 ## R CMD check results
 
-0 errors | 0 warnings | 0 note
+0 errors | 0 warnings | 0 notes
 
-* This is a new resubmission after Victoria Wimmer feedbacks.
+## Resubmission
 
-> "If there are references describing the methods in your package, please add these in the description field of your DESCRIPTION file"
-
-=> There is no references in the package
-
-> Please add \value to .Rd files regarding exported methods
-> Missing Rd-tags:
->        fake_ticket_client.Rd: \value
->        pipe.Rd: \value
-
-=> Added value to fake_ticket_client.Rd & pipe.Rd
+This release fixes the problems shown on the CRAN check results page
+(deadline 2027-01-09): `purrr::rerun()`, which is defunct in recent
+versions of purrr, has been replaced with `purrr::map()`.
