@@ -1,5 +1,7 @@
-# fakir 1.0.0
+# fakir 1.1.0
 
+* Replace defunct `purrr::rerun()` with `purrr::map()`, fixing CRAN check errors with recent versions of purrr.
+* Fix "Lost braces" Rd NOTE in `fra_sf` documentation.
 * fix: fixing issue with locals in fake_ticket_client (#9)
 
 # fakir 0.2.0
